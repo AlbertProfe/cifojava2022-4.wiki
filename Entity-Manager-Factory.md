@@ -52,16 +52,22 @@ The org.hibernate.annotations package contains some annotations which are offere
                  <properties>
                          <property name="javax.persistence.jdbc.driver"
                                    value="org.h2.Driver" />
+
                          <property name="javax.persistence.jdbc.url"
                                    value="jdbc:h2:tcp://localhost/~/dataBaseH2/campusPayPal" />
+
                          <property name="javax.persistence.jdbc.user"
                                    value="albert" />
+
                          <property name="javax.persistence.jdbc.password"
                                    value="1234" />
+
                          <property name="hibernate.dialect"
                                    value="org.hibernate.dialect.H2Dialect" />
+
                          <property name="hibernate.show_sql"
                                    value="true" />
+
                          <property name="hibernate.hbm2ddl.auto"
                                    value="create" />
                  </properties>
