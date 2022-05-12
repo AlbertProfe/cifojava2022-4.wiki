@@ -75,6 +75,36 @@ The org.hibernate.annotations package contains some annotations which are offere
 </persistence>
 
 
+
+## Methods
+
+        //create a manager to do all the CRUD operations with student object
+        //i can create manager cause I created JPAUtils
+        EntityManager manager = JPAUtils.getEntityManger();
+        //manager call Transaction, that is, it is a state to persist
+        EntityTransaction transaction = manager.getTransaction();
+        //let s start with begin the operations, thanks to transaction object
+        transaction.begin();
+
+        //Student studentCreated =new Student(1,"Alex", "Pixel", 25, "alex@helsinki.uni");
+        Student studentCreated =new Student(2,"Ricard", "Jones", 15, "ricki@helsinki.uni");
+        //prepares the operation to be done
+        manager.persist(studentCreated);
+        //this operation WRITES the object on the actual table
+        transaction.commit();
+        manager.close();
+
+**JPA uses the EntityManager API for runtime usage**. The EntityManager represents the application session or dialog with the database. Each request, or each client will use its own EntityManager to access the database. The EntityManager also represents a transaction context, and in a typical stateless model a new EntityManager is created for each transaction. In a stateful model, an EntityManager may match the lifecycle of a client's session.
+
+The EntityManager provides an [API](https://en.wikibooks.org/wiki/Java_Persistence/Persisting) for all required persistence operations. These include the following CRUD operations:
+
+* persist (INSERT)
+* merge (UPDATE)
+* remove (DELETE)
+* find (SELECT)
+
+The EntityManager is** an object-oriented API**, so does not map directly onto database SQL or DML operations. F_or example to update an object, you just need to read the object and change its state through its set methods, and then call commit on the transaction_. The EntityManager figures out which objects you changed and performs the correct updates to the database, there is no explicit update operation in JPA.
+
 ## POJO, BEAN, Entity and others
 
 * POJO (Plain Ordinary Java Object) : it can be understood as a simple entity class and used as auxiliary classes to support business logic.
