@@ -1,5 +1,16 @@
 # Java JDBC: demoMavenH2
+## Java JDBC
 
+
+### JDBC is Database Independent
+The Java JDBC API standardizes how to connect to a database, how to execute queries against it, how to navigate the result of such a query, and how to execute updates in the database, etc..
+
+### JDBC is Not SQL Independent
+JDBC does not standardize the SQL sent to the database. The SQL is written by you, the user of the JDBC API. The SQL dialect used by the various different databases will vary slightly,** be careful.**
+
+### JDBC is for Relational Databases
+The Java JDBC API is intended for interaction with relational databases, meaning databases that you interact with via standard SQL. The JDBC API is not intended for non-relational databases.
+## What is H2 Database
 ## Project demoMavenH2
 
 With a Maven Java project: [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMavenH2)
