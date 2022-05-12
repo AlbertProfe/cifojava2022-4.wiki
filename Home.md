@@ -1,7 +1,7 @@
 Welcome to the cifojava2022-4 wiki!
 
 # How to connect Java Project with JDBC to H2 SQL Database
-
+## What is H2 Database
 
 H2 is pure Java SQL database, which means you can embed H2 directly in your Java applications without any database installation.
 - Very fast, open source, JDBC API compatible.
