@@ -14,7 +14,7 @@ With such features, H2 can be used for rapid prototype development,** testing pu
 
 ## Java JDBC: demoMavenH2
 
-Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMavenH2). 
+Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMavenH2) 
 
 
 
@@ -22,4 +22,4 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMav
 
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jpa)
 ## JPA
-Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/libraryH2Command). 
+Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/libraryH2Command) 
