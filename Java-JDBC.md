@@ -28,11 +28,11 @@ We use in this project:
 
 ## Dependencies
 
-`<dependency>`
-    `<groupId>com.h2database</groupId>`
-    `<artifactId>h2</artifactId>`
-    `<version>1.4.199</version>`
-`</dependency>`
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <version>1.4.199</version>
+        </dependency>
 
 
 ## Main class
