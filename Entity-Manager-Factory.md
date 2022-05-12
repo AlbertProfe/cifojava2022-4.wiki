@@ -60,11 +60,11 @@ The **persistence.xml file **is a standard configuration file in [JPA](https://d
 ## POJO, BEAN, Entity and others
 
 
-* JavaBean: Presentation Layer (Presentation Layer). JavaBean is more of a specification, that is, a Java object that contains a set of set and get methods.
-* Entity: Service layer (Service layer). An [entity](https://docs.jboss.org/hibernate/annotations/3.5/reference/en/html/entity.html) is a lightweight persistence domain object. Typically, an entity represents a table in a relational database, and each [entity](https://docs.oracle.com/javaee/6/tutorial/doc/bnbqa.html) instance corresponds to a row in that table. The primary programming artifact of an entity is the entity class, although entities can use helper classes.
+* JavaBean (Presentation Layer) : JavaBean is more of a specification, that is, a Java object that contains a set of set and get methods.
+* Entity (Service layer) : An [entity](https://docs.jboss.org/hibernate/annotations/3.5/reference/en/html/entity.html) is a lightweight persistence domain object. Typically, an entity represents a table in a relational database, and each [entity](https://docs.oracle.com/javaee/6/tutorial/doc/bnbqa.html) instance corresponds to a row in that table. The primary programming artifact of an entity is the entity class, although entities can use helper classes.
 
 * DAO: Data access layer (data access layer).
-* POJO: Plain Ordinary Java Object, it can be understood as a simple entity class and used as auxiliary classes to support business logic.
+* POJO (Plain Ordinary Java Object) : it can be understood as a simple entity class and used as auxiliary classes to support business logic.
 * DTO (Data Transfer Object): When POJO is transferred between systems. When we need to transfer data between two systems, one way is to serialize the POJO and transfer it. The POJO in this transfer state is the DTO.
 
 　
