@@ -7,24 +7,27 @@ The **EntityManager API is great,** but how does the server know which database 
 The **persistence.xml file** is a standard configuration file in [JPA](https://docs.jboss.org/jbossas/docs/Server_Configuration_Guide/4/html/ch01s02s01.html). It has to be included in the META-INF directory inside the JAR file that contains the entity beans. The persistence.xml file must define a **persistence-unit** with a unique name in the current scoped classloader.
 ### Hibernate annotations
 The org.hibernate.annotations package contains some annotations which are offered by Hibernate, on top of the standard [Jakarta Persistence annotations.](https://access.redhat.com/documentation/es-es/red_hat_jboss_enterprise_application_platform/7.3/html/developing_hibernate_applications/hibernate_annotations-1) 
+
 ## Dependencies
 
-`<dependency>`
-            `<groupId>org.hibernate</groupId>`
-            `<artifactId>hibernate-entitymanager</artifactId>`
-            `<version>5.4.7.Final</version>`
-`</dependency>`
-`<dependency>`
-            `<groupId>mysql</groupId>`
-            `<artifactId>mysql-connector-java</artifactId>`
-            `<version>5.1.6</version>`
-`</dependency>`
-`<!-- https://mvnrepository.com/artifact/com.h2database/h2 -->`
-`<dependency>`
-            `<groupId>com.h2database</groupId>`
-            `<artifactId>h2</artifactId>`
-            `<version>1.4.199</version>`
-`</dependency>`
+        <dependency>
+            <groupId>org.hibernate</groupId>
+            <artifactId>hibernate-entitymanager</artifactId>
+            <version>5.4.7.Final</version>
+        </dependency>
+
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <version>5.1.6</version>
+        </dependency>
+
+        <!-- https://mvnrepository.com/artifact/com.h2database/h2 -->
+        <dependency>
+            <groupId>com.h2database</groupId>
+            <artifactId>h2</artifactId>
+            <version>1.4.199</version>
+        </dependency>
 
 
 ## persistence.xml
