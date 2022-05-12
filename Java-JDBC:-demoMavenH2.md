@@ -10,7 +10,7 @@ JDBC does not standardize the SQL sent to the database. The SQL is written by yo
 
 ### JDBC is for Relational Databases
 The Java JDBC API is intended for interaction with relational databases, meaning databases that you interact with via standard SQL. The JDBC API is not intended for non-relational databases.
-## What is H2 Database
+
 ## Project demoMavenH2
 
 With a Maven Java project: [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMavenH2)
