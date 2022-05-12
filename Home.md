@@ -18,8 +18,8 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMav
 
 
 
-## Entity Manager Factory
+## Entity Manager Factory: test-hibernate-jpa
 
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jpa)
-## JPA
+## JPA: libraryH2Command
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/libraryH2Command) 
