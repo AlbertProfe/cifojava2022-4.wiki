@@ -1,5 +1,5 @@
 # Java JDBC: demoMavenH2
-## Java JDBC
+## Java JDBC API
 
 
 ### JDBC is Database Independent
