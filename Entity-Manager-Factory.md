@@ -1,1 +1,53 @@
-Entity Manager Factory
+# Entity Manager Factory
+
+## Dependencies
+
+`<dependency>`
+            `<groupId>org.hibernate</groupId>`
+            `<artifactId>hibernate-entitymanager</artifactId>`
+            `<version>5.4.7.Final</version>`
+`</dependency>`
+`<dependency>`
+            `<groupId>mysql</groupId>`
+            `<artifactId>mysql-connector-java</artifactId>`
+            `<version>5.1.6</version>`
+`</dependency>`
+`<!-- https://mvnrepository.com/artifact/com.h2database/h2 -->`
+`<dependency>`
+            `<groupId>com.h2database</groupId>`
+            `<artifactId>h2</artifactId>`
+            `<version>1.4.199</version>`
+`</dependency>`
+
+
+## persistence.xml
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+`<persistence version="2.1"`
+             `xmlns="http://xmlns.jcp.org/xml/ns/persistence"`
+             `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
+             `xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence`
+             `http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">`
+
+        `<persistence-unit name="mysql-jpa-student">`
+        `<class>Student</class>`
+                 `<properties>`
+                         `<property name="javax.persistence.jdbc.driver"`
+                                   `value="org.h2.Driver" />`
+                         `<property name="javax.persistence.jdbc.url"`
+                                   `value="jdbc:h2:tcp://localhost/~/dataBaseH2/campusPayPal" />`
+                         `<property name="javax.persistence.jdbc.user"`
+                                   `value="albert" />`
+                         `<property name="javax.persistence.jdbc.password"`
+                                   `value="1234" />`
+                         `<property name="hibernate.dialect"`
+                                   `value="org.hibernate.dialect.H2Dialect" />`
+                         `<property name="hibernate.show_sql"`
+                                   `value="true" />`
+                         `<property name="hibernate.hbm2ddl.auto"`
+                                   `value="create" />`
+                 `</properties>`
+        `</persistence-unit>`
+`</persistence>`
