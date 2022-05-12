@@ -1,4 +1,4 @@
-# Entity Manager Factory
+# Entity Manager API: manager and factory
 
 ## Definition
 
