@@ -1,5 +1,9 @@
 # Entity Manager Factory
+## Definition
 
+The **EntityManager API is great,** but how does the server know which database it is supposed to save / update / query the entity objects? How do we configure the underlying object-relational-mapping engine and cache for better performance and trouble shooting? The persistence.xml file gives you complete flexibility to configure the EntityManager.
+
+The **persistence.xml file **is a standard configuration file in [JPA](https://docs.jboss.org/jbossas/docs/Server_Configuration_Guide/4/html/ch01s02s01.html). It has to be included in the META-INF directory inside the JAR file that contains the entity beans. The persistence.xml file must define a **persistence-unit** with a unique name in the current scoped classloader. 
 ## Dependencies
 
 `<dependency>`
@@ -25,29 +29,32 @@
 
 <?xml version="1.0" encoding="UTF-8"?>
 
-`<persistence version="2.1"`
-             `xmlns="http://xmlns.jcp.org/xml/ns/persistence"`
-             `xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"`
-             `xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence`
-             `http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">`
+<persistence version="2.1"
+             xmlns="http://xmlns.jcp.org/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
+             http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 
-        `<persistence-unit name="mysql-jpa-student">`
-        `<class>Student</class>`
-                 `<properties>`
-                         `<property name="javax.persistence.jdbc.driver"`
-                                   `value="org.h2.Driver" />`
-                         `<property name="javax.persistence.jdbc.url"`
-                                   `value="jdbc:h2:tcp://localhost/~/dataBaseH2/campusPayPal" />`
-                         `<property name="javax.persistence.jdbc.user"`
-                                   `value="albert" />`
-                         `<property name="javax.persistence.jdbc.password"`
-                                   `value="1234" />`
-                         `<property name="hibernate.dialect"`
-                                   `value="org.hibernate.dialect.H2Dialect" />`
-                         `<property name="hibernate.show_sql"`
-                                   `value="true" />`
-                         `<property name="hibernate.hbm2ddl.auto"`
-                                   `value="create" />`
-                 `</properties>`
-        `</persistence-unit>`
-`</persistence>`
+        <persistence-unit name="mysql-jpa-student">
+        <class>Student</class>
+                 <properties>
+                         <property name="javax.persistence.jdbc.driver"
+                                   value="org.h2.Driver" />
+                         <property name="javax.persistence.jdbc.url"
+                                   value="jdbc:h2:tcp://localhost/~/dataBaseH2/campusPayPal" />
+                         <property name="javax.persistence.jdbc.user"
+                                   value="albert" />
+                         <property name="javax.persistence.jdbc.password"
+                                   value="1234" />
+                         <property name="hibernate.dialect"
+                                   value="org.hibernate.dialect.H2Dialect" />
+                         <property name="hibernate.show_sql"
+                                   value="true" />
+                         <property name="hibernate.hbm2ddl.auto"
+                                   value="create" />
+                 </properties>
+        </persistence-unit>
+</persistence>
+
+
+
