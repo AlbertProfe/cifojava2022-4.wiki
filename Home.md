@@ -15,18 +15,21 @@ With such features, H2 can be used for rapid prototype development,** testing pu
 ## Java JDBC
 ### demoMavenH2
 
-Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMavenH2) 
+
 Java™ database connectivity (JDBC) is the JavaSoft specification of a standard application programming interface (API) that allows Java programs to access database management systems. The JDBC API consists of a set of interfaces and classes written in the Java programming language.
 
 Using these standard interfaces and classes, programmers can write applications that connect to databases, send queries written in structured query language (SQL), and process the results.
 
 Since [JDBC](https://www.ibm.com/docs/en/informix-servers/12.10?topic=started-what-is-jdbc) is a standard specification, one Java program that uses the JDBC API can connect to any database management system (DBMS), as long as a driver exists for that particular DBMS.
 
+Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMavenH2) 
 
 ## Entity Manager API
 ### test-hibernate-jpa
 
-Java Persistence API is a Java Specification and Standard for Object Relational Mapping (ORM). In Object Relational Mapping we create Java Objects which represents the database entities. ORM also provides an EntityManager which provides methods to create, delete, update and find the objects from database. We don’t need to write low level queries, we just need to use entity manager and access the entities through java objects.
+Java Persistence API is a Java Specification and Standard for Object Relational Mapping (ORM). In Object Relational Mapping we create Java Objects which represents the database entities. ORM also provides an EntityManager which provides methods to create, delete, update and find the objects from database. 
+
+We don’t need to write low level queries, we just need to use entity manager and access the entities through java objects.
 
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jpa)
 
