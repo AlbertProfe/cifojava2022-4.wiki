@@ -103,7 +103,7 @@ The EntityManager provides an [API](https://en.wikibooks.org/wiki/Java_Persisten
 * remove (DELETE)
 * find (SELECT)
 
-The EntityManager is **an object-oriented API**, so does not map directly onto database SQL or DML operations. F_or example to update an object, you just need to read the object and change its state through its set methods, and then call commit on the transaction_. The EntityManager figures out which objects you changed and performs the correct updates to the database, there is no explicit update operation in JPA.
+The EntityManager is **an object-oriented API**, so does not map directly onto database SQL or DML operations. _For example to update an object, you just need to read the object and change its state through its set methods, and then call commit on the transaction_ . The EntityManager figures out which objects you changed and performs the correct updates to the database, there is no explicit update operation in JPA.
 
 ## POJO, BEAN, Entity and others
 
