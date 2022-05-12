@@ -3,7 +3,7 @@
 ### EntityManager API
 
 The **EntityManager API is great,** but how does the server know which database it is supposed to save / update / query the entity objects? How do we configure the underlying object-relational-mapping engine and cache for better performance and trouble shooting? The persistence.xml file gives you complete flexibility to configure the EntityManager.
-
+### persistence.xml
 The **persistence.xml file** is a standard configuration file in [JPA](https://docs.jboss.org/jbossas/docs/Server_Configuration_Guide/4/html/ch01s02s01.html). It has to be included in the META-INF directory inside the JAR file that contains the entity beans. The persistence.xml file must define a **persistence-unit** with a unique name in the current scoped classloader.
 ### Hibernate annotations
 The org.hibernate.annotations package contains some annotations which are offered by Hibernate, on top of the standard [Jakarta Persistence annotations.](https://access.redhat.com/documentation/es-es/red_hat_jboss_enterprise_application_platform/7.3/html/developing_hibernate_applications/hibernate_annotations-1) 
