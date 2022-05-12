@@ -20,7 +20,6 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMav
 
 ## Entity Manager Factory
 
-Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jp). 
-a
+Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jp)
 ## JPA
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/libraryH2Command). 
