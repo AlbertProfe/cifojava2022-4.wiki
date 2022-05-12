@@ -23,6 +23,8 @@ We use in this project:
     * The Java JDBC Statement, java.sql.Statement, interface is used to execute SQL statements against a relational database.
     * You obtain a JDBC Statement from a JDBC Connection. Once you have a Java Statement instance you can execute either a database query or an database update with it. 
  *   `result = statement.executeUpdate();`
+      * The Java JDBC ResultSet interface represents the result of a database query. The text about queries shows how the result of a query is returned as a java.sql.ResultSet.
+      * This ResultSet is then iterated to inspect the result.
 
 ## Dependencies
 
