@@ -12,14 +12,17 @@ With such features, H2 can be used for rapid prototype development,** testing pu
 
 [H2 Java DataBase](http://www.h2database.com/html/build.html)
 
-## Java JDBC: demoMavenH2
+## Java JDBC
+### demoMavenH2
 
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/demoMavenH2) 
 
 
 
-## Entity Manager Factory: test-hibernate-jpa
+## Entity Manager Factory
+### test-hibernate-jpa
 
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hibernate-jpa)
-## JPA: libraryH2Command
+## JPA
+### libraryH2Command
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/libraryH2Command) 
