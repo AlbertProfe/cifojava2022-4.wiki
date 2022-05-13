@@ -6,6 +6,8 @@
 
 The **EntityManager API is great,** but how does the server know which database it is supposed to save / update / query the entity objects? How do we configure the underlying object-relational-mapping engine and cache for better performance and trouble shooting? The persistence.xml file gives you complete flexibility to configure the EntityManager.
 
+![Configuration and creation of Entity Manager](http://www.jtech.ua.es/j2ee/restringido/jpa/imagenes/entity-manager.png)
+
 ### Persistence.xml
 
 The **persistence.xml file** is a standard configuration file in [JPA](https://docs.jboss.org/jbossas/docs/Server_Configuration_Guide/4/html/ch01s02s01.html). It has to be included in the META-INF directory inside the JAR file that contains the entity beans. The persistence.xml file must define a **persistence-unit** with a unique name in the current scoped classloader.
@@ -104,6 +106,10 @@ The EntityManager provides an [API](https://en.wikibooks.org/wiki/Java_Persisten
 * find (SELECT)
 
 The EntityManager is **an object-oriented API**, so does not map directly onto database SQL or DML operations. _For example to update an object, you just need to read the object and change its state through its set methods, and then call commit on the transaction_ . The EntityManager figures out which objects you changed and performs the correct updates to the database, there is no explicit update operation in JPA.
+
+Entity manager operations. The table describes entity manager operations.
+
+![The main operations that can be performed by an entity manager:](https://drive.google.com/file/d/1cf-gOQYtoWaoGfBHG6FVXvU2fmyVQwoO/view?usp=sharing)
 
 ## POJO, BEAN, Entity and others
 
