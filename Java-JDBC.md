@@ -1,7 +1,7 @@
 # Java JDBC: demoMavenH2
 ## Java JDBC API
 
-![Architecture JDBC RDMS](https://drive.google.com/uc?id=1DWNfNUo5ID6VcROmmoOk8iaBc8jaluDR)
+![APIJDBC RDMS](https://www.javarticles.com/wp-content/uploads/2015/01/JdbcTemplateFlow1.png)
 
 
 
