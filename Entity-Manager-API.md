@@ -113,14 +113,14 @@ Entity manager [operations](https://www.ibm.com/docs/en/wasdtfe?topic=architectu
 
 ## POJO, BEAN, Entity and others
 
-* POJO (Plain Ordinary Java Object) : it can be understood as a simple entity class and used as auxiliary classes to support business logic.
+* POJO (Plain Ordinary Java Object) : it can be understood as a simple entity [class](https://en.wikipedia.org/wiki/Plain_old_Java_object) and used as auxiliary classes to support business logic.
 
 * JavaBean (Presentation Layer) : JavaBean is a [specification/standard](https://www.oracle.com/java/technologies/javase/javabeans-spec.html), that is, a Java object that contains a set of set and get methods:
   * All properties are private (use getters/setters)
   * A public no-argument constructor
   * Implements Serializable. 
 
-* Entity (Service layer) : An [entity](https://docs.jboss.org/hibernate/annotations/3.5/reference/en/html/entity.html) is a lightweight **persistence domain object**. Typically, an entity represents a table in a relational database, and each [entity](https://docs.oracle.com/javaee/6/tutorial/doc/bnbqa.html) instance corresponds to a row in that table. The primary programming artifact of an entity is the entity class, although entities can use helper classes.
+* Entity (Service layer) : An [entity](https://docs.jboss.org/hibernate/annotations/3.5/reference/en/html/entity.html) is a lightweight **persistence domain object**. Typically, an [entity](https://docs.oracle.com/cd/E16439_01/doc.1013/e13981/undejbs003.htm) represents a table in a relational database, and each [entity](https://docs.oracle.com/javaee/6/tutorial/doc/bnbqa.html) instance corresponds to a row in that table. The primary programming artifact of an entity is the entity class, although entities can use helper classes.
 
 * DAO (data access layer) : The Data Access Object (DAO) pattern is a structural pattern that allows us to **isolate the application/business layer** from the persistence layer (usually a relational database) using an abstract API.
 
