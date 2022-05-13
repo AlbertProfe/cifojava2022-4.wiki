@@ -4,7 +4,7 @@
 
 ### EntityManager API
 
-The **EntityManager API is great,** but how does the server know which database it is supposed to save / update / query the entity objects? How do we configure the underlying object-relational-mapping engine and cache for better performance and trouble shooting? The persistence.xml file gives you complete flexibility to configure the [http://www.jtech.ua.es/j2ee/restringido/jpa/sesion05-apuntes.html](EntityManager).
+The **EntityManager API is great,** but how does the server know which database it is supposed to save / update / query the entity objects? How do we configure the underlying object-relational-mapping engine and cache for better performance and trouble shooting? The persistence.xml file gives you complete flexibility to configure the [EntitiManager]([http://www.jtech.ua.es/j2ee/restringido/jpa/sesion05-apuntes.html).
 
 ![Configuration and creation of Entity Manager](http://www.jtech.ua.es/j2ee/restringido/jpa/imagenes/entity-manager.png)
 
