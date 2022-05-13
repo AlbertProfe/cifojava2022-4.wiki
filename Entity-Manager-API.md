@@ -115,7 +115,7 @@ Entity manager [operations](https://www.ibm.com/docs/en/wasdtfe?topic=architectu
 
 * POJO (Plain Ordinary Java Object) : it can be understood as a simple entity [class](https://en.wikipedia.org/wiki/Plain_old_Java_object) and used as auxiliary classes to support business logic.
 
-* JavaBean (Presentation Layer) : JavaBean is a [specification/standard](https://www.oracle.com/java/technologies/javase/javabeans-spec.html), that is, a Java object that contains a set of set and get methods:
+* JavaBean (Presentation Layer) : [Java Bean](https://en.wikipedia.org/wiki/JavaBeans) is a [specification/standard](https://www.oracle.com/java/technologies/javase/javabeans-spec.html), that is, a Java object that contains a set of set and get methods:
   * All properties are private (use getters/setters)
   * A public no-argument constructor
   * Implements Serializable. 
