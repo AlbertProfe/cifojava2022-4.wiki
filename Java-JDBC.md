@@ -1,6 +1,9 @@
 # Java JDBC: demoMavenH2
 ## Java JDBC API
 
+![Architecture JDBC RDMS](https://drive.google.com/uc?id=1DWNfNUo5ID6VcROmmoOk8iaBc8jaluDR)
+
+
 
 ### JDBC is Database Independent
 The Java JDBC API standardizes how to connect to a database, how to execute queries against it, how to navigate the result of such a query, and how to execute updates in the database, etc..
@@ -104,5 +107,11 @@ We use in this project:
 
 
  `
+
+## Architecture Servlets
+
+Servlet Container vs. Spring Containers, [link](https://mossgreen.github.io/Servlet-Containers-and-Spring-Framework/).
+
+![Architecture JDBC RDMS](https://drive.google.com/uc?id=1eIblpX5Z7c6_JhVIFA5EnXUQlbSY4xuA)
 
 
