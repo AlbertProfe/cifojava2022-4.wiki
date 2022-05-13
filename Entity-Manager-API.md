@@ -109,7 +109,7 @@ The EntityManager is **an object-oriented API**, so does not map directly onto d
 
 Entity manager [operations](https://www.ibm.com/docs/en/wasdtfe?topic=architecture-entity-manager). The table describes entity manager operations. The main operations that can be performed by an entity manager:
 
-![entity manager](https://drive.google.com/file/d/1cf-gOQYtoWaoGfBHG6FVXvU2fmyVQwoO)
+![entity manager](https://drive.google.com/uc?id=1cf-gOQYtoWaoGfBHG6FVXvU2fmyVQwoO)
 
 ## POJO, BEAN, Entity and others
 
