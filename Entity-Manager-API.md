@@ -49,8 +49,8 @@ The org.hibernate.annotations package contains some annotations which are offere
              xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
              http://xmlns.jcp.org/xml/ns/persistence/persistence_2_1.xsd">
 
-        <persistence-unit name="mysql-jpa-student">
-        <class>Student</class>
+        <persistence-unit name="paypalcampus-repository">
+        <class>User</class>
                  <properties>
                          <property name="javax.persistence.jdbc.driver"
                                    value="org.h2.Driver" />
