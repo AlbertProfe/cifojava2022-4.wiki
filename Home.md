@@ -36,3 +36,12 @@ Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/test-hi
 ## (3) JPA Data Spring Boot
 ### libraryH2Command
 Project [repo](https://github.com/AlbertProfe/cifojava2022-4/tree/master/libraryH2Command) 
+
+Base project:
+
+- POM
+- DataBase H2
+- Application.Properties
+- Command Line [Runner](https://github.com/AlbertProfe/cifojava2022-4/blob/master/libraryH2Command/src/main/java/com/example/myfirstprojectspring/ApplicationCommandRunner.java) with methods to test
+- @Entity [Book](https://github.com/AlbertProfe/cifojava2022-4/blob/master/libraryH2Command/src/main/java/com/example/myfirstprojectspring/Book.java)
+- @BookService and @BookRepository
