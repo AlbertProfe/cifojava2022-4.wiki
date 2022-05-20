@@ -44,4 +44,4 @@ Base project:
 - Application.Properties
 - Command Line [Runner](https://github.com/AlbertProfe/cifojava2022-4/blob/master/libraryH2Command/src/main/java/com/example/myfirstprojectspring/ApplicationCommandRunner.java) with methods to test
 - @Entity [Book](https://github.com/AlbertProfe/cifojava2022-4/blob/master/libraryH2Command/src/main/java/com/example/myfirstprojectspring/Book.java)
-- @BookService Read and [Create operations](https://github.com/AlbertProfe/cifojava2022-4/blob/master/libraryH2Command/src/main/java/com/example/myfirstprojectspring/BookService.java) and @BookRepository
+- @BookService Read and [Create operations](https://github.com/AlbertProfe/cifojava2022-4/blob/master/libraryH2Command/src/main/java/com/example/myfirstprojectspring/BookService.java) and @BookRepository JPA [2.0](https://github.com/AlbertProfe/cifojava2022-4/blob/e5f515ff93a99cc270bcfca47f3b4f0aef63d4b3/libraryH2Command/pom.xml#L23)
